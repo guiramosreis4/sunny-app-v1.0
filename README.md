@@ -28,11 +28,10 @@ Abaixo estão as ferramentas e tecnologias utilizadas no desenvolvimento deste r
 
 Design & Prototipagem: Stitch
 
-Front-end: [Ex: React, React Native, Flutter, HTML/CSS]
+Front-end: React, HTML/CSS
 
-Back-end: [Ex: Node.js, Python, Firebase]
+Back-end: Node.js, Typescript
 
-Banco de Dados: [Ex: PostgreSQL, Firestore]
 
 📄 Licença
 
